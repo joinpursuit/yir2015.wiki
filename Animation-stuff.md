@@ -7,3 +7,4 @@ Scroll Libraries
 
 * http://scrollmagic.io/
 * http://imakewebthings.com/waypoints/
+* http://rileyjshaw.com/sweep/
