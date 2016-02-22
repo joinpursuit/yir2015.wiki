@@ -1,5 +1,5 @@
 Welcome to the yir2015 wiki!
 
-[Animations](../Animation-stuff)
+[Animations](../wiki/Animation-stuff)
 
-[Data Visualizations](../Data-Visualizations)
+[Data Visualizations](../wiki/Data-Visualizations)
