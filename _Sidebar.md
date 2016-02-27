@@ -1,4 +1,5 @@
-![https://avatars3.githubusercontent.com/u/5825944?v=3&s=200](http://www.c4q.nyc)
+![Coalition for Queens Logo](https://avatars3.githubusercontent.com/u/5825944?v=3&s=210)
+
 
 2015 Year in Review
 ===================
