@@ -8,3 +8,7 @@ Scroll Libraries
 * http://scrollmagic.io/
 * http://imakewebthings.com/waypoints/
 * http://rileyjshaw.com/sweep/
+
+HTML5 Video
+
+* http://thenewcode.com/777/Create-Fullscreen-HTML5-Page-Background-Video
